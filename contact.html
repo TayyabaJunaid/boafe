@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Boafè</title>
+<meta name="description" content="Visit, call or message Boafè book café. Opening hours, address and a contact form.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html">Boafè</a>
+    <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Menu &amp; Books</a></li><li><a href="about.html">About</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+  </div>
+</header>
+
+<div class="page-title">
+  <div class="wrap">
+    <h1>Visit &amp; contact</h1>
+    <p>Questions, table bookings or book requests? Send us a note.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap split" style="align-items:start">
+    <div>
+      <h2>Send a message</h2>
+      <form id="contact-form" action="#" method="post">
+        <div>
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" required autocomplete="name">
+        </div>
+        <div>
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" required autocomplete="email">
+        </div>
+        <div>
+          <label for="topic">What is it about?</label>
+          <select id="topic" name="topic">
+            <option>Table booking</option>
+            <option>Book club</option>
+            <option>Book donation or swap</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </div>
+    <div class="details">
+      <h2>Find us</h2>
+      <p><strong>Address</strong><br>Boafè Book Café, [Your street address], [Your city]</p>
+      <p><strong>Phone</strong><br>+92 300 0000000</p>
+      <p><strong>Email</strong><br><a href="mailto:hello@boafe.example">hello@boafe.example</a></p>
+      <p><strong>Hours</strong><br>Mon – Fri: 8 am – 10 pm<br>Sat – Sun: 9 am – 11 pm</p>
+      <div class="map-box">Optional: paste your Google Maps embed here (Share &rarr; Embed a map).</div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <strong>Boafè</strong>
+      <p>Books, coffee and slow afternoons.</p>
+    </div>
+    <div>
+      <p>Open daily, 8 am – 10 pm</p>
+      <p><a href="contact.html">Find us &amp; say hello</a></p>
+    </div>
+    <div>
+      <p>&copy; 2026 Boafè Book Café</p>
+      <p>Student project built with HTML &amp; CSS</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
